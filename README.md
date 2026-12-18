@@ -1,2 +1,2 @@
-# api-gateway
-Centralized API gateway for routing banking microservices using Spring Cloud Gateway.
+# API Gateway
+Run Eureka and all business services first. http://localhost:8080 routes customer/account/credit APIs via Eureka.
